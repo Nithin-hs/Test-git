@@ -2,6 +2,7 @@
 
 Daily reports on new AI models and what they are good for, newest first.
 
+- [30 December 2026](2026-12-30.md)
 - [29 December 2026](2026-12-29.md)
 - [28 December 2026](2026-12-28.md)
 - [27 December 2026](2026-12-27.md)
